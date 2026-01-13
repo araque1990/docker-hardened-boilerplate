@@ -1,0 +1,12 @@
+{
+    "name": "araque1990/docker-hardened-boilerplate",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {
+        "php": "^8.4",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

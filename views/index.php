@@ -1,0 +1,1 @@
+<h1>Bienvenido al Boilerplate Hardened</h1>

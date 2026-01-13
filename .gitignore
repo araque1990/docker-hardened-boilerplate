@@ -1,0 +1,18 @@
+# Docker & OS
+.env
+docker/php/local.ini (opcional, podrías subir uno base)
+.DS_Store
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# Node / pnpm
+node_modules/
+pnpm-lock.yaml
+dist/
+public/build/
+
+# IDEs
+.vscode/
+.idea/
